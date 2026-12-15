@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animist Robotics</title>
+<meta name="description" content="Animist Robotics is building a self-contained learner that runs onboard and improves from its own experience, on any body, sensor or environment.">
+<meta name="theme-color" content="#e2ebe9">
+<link rel="canonical" href="https://animistrobotics.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://animistrobotics.com/">
+<meta property="og:title" content="Animist Robotics">
+<meta property="og:description" content="Onboard intelligence that learns from its own experience.">
+<meta property="og:image" content="https://animistrobotics.com/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Animist Robotics logo beside an ink drawing of a walking robot picking a pear, in a foggy forest">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<!-- Applies a saved light or dark choice before the page draws. With none saved, the page follows the system. -->
+<script>try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}</script>
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./assets/touch-icon.png">
+
+<!-- FONTS: loaded from Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&amp;family=Homemade+Apple&amp;display=swap">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<!-- ===== OPENING ===== -->
+<div class="hero">
+  <img class="forest" src="./assets/fog-forest.webp" alt="">
+  <div class="wrap">
+    <header>
+      <a class="logo" href="#"><img class="on-light" src="./assets/logo-spruce.svg" alt="Animist Robotics" width="293" height="30"><img class="on-dark" src="./assets/logo-fog.svg" alt="Animist Robotics" width="293" height="30"></a>
+      <nav aria-label="Main">
+        <a href="#questions">Research</a>
+        <a href="#involved">Get involved</a>
+        <button class="theme" type="button" hidden>Dark mode</button>
+      </nav>
+    </header>
+    <div class="opening">
+      <div class="words">
+        <div class="pitch">
+          <h1>Onboard intelligence that learns from its own experience.</h1>
+          <p class="lead">Animist Robotics is building a self-contained learner that runs onboard and improves from its own experience, on any body, sensor or environment.</p>
+        </div>
+
+        <!-- MAILING LIST, form 1 of 2. The second is under GET INVOLVED. Change both.
+             Buttondown: replace YOUR-USERNAME with your Buttondown username.
+             Kit: put your Kit form's address in action="", and change name="email" to name="email_address".
+             Until you change them, the buttons open an email to hello@animistrobotics.com instead. -->
+        <form class="signup" action="https://buttondown.com/api/emails/embed-subscribe/YOUR-USERNAME" method="post">
+          <h2 class="title">Follow the research</h2>
+          <label for="email-1">Email address</label>
+          <div class="row">
+            <input id="email-1" name="email" type="email" autocomplete="email" placeholder="you@university.edu" required aria-describedby="help-1 message-1">
+            <input type="hidden" name="embed" value="1">
+            <button class="button main" type="submit">Join the list</button>
+          </div>
+          <p class="message" id="message-1" role="status" hidden></p>
+          <p class="caption" id="help-1">Regular research notes. Unsubscribe any time.</p>
+        </form>
+      </div>
+      <figure>
+        <div class="plate">
+          <img src="./assets/forager.webp" width="1000" height="1896" alt="Ink drawing of a tall walking robot picking a pear: a long scaled neck, a soft hand cupping the fruit, and a basket body full of pears on two long legs. A round orange-red disc, the learner, sits at the base of the neck.">
+          <svg viewBox="0 0 1391 2637" aria-hidden="true"><path d="M529 1275Q700 1200 806 1062" fill="none" stroke="currentColor" stroke-width="1.4" vector-effect="non-scaling-stroke" stroke-linecap="round"/><circle cx="529" cy="1275" r="9" fill="currentColor"/></svg>
+          <span class="note" aria-hidden="true">The learner</span>
+        </div>
+      </figure>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<!-- ===== OUR APPROACH ===== -->
+<section class="wrap split">
+  <h2 class="headline">Our approach</h2>
+  <div class="prose">
+    <p>Most robot learning buys reliability through coverage: collect enough data to span every condition the robot will meet, then hope. That pays off for one body doing one task at scale. It does not pay off for the thousands of niches where each job has its own body, sensors and environment, and where no internet-scale dataset exists.</p>
+    <p>We think reliability should come from adaptation, not coverage. Experience is the one data source that exists for every body, and it always matches the body being deployed.</p>
+    <p>Our plan is to make the learner reliable first, then scale it. For us, scale means more bodies and more environments, not more data.</p>
+  </div>
+</section>
+
+<!-- ===== BODIES ===== -->
+<section class="wrap follow-on" id="bodies">
+  <h2 class="headline">One learner, many bodies</h2>
+  <p class="lead">The learner stays the same. The body is built for the job.</p>
+  <div class="bodies">
+    <figure class="arm">
+      <img src="./assets/arm.webp" width="900" height="947" loading="lazy" alt="Ink drawing of a scaled, cable-driven arm holding a pine cone">
+      <figcaption><h3 class="pen">Sorter</h3><p>Picks up, sorts and places.</p></figcaption>
+    </figure>
+    <figure class="swimmer">
+      <img src="./assets/swimmer.webp" width="1400" height="565" loading="lazy" alt="Ink drawing of a long, scaled underwater robot with a rippling fin, bending down to read a weld on a pipe">
+      <figcaption><h3 class="pen">Swimmer</h3><p>Inspects pipes, welds and moorings underwater.</p></figcaption>
+    </figure>
+    <figure class="forager">
+      <img src="./assets/forager.webp" width="1000" height="1896" loading="lazy" alt="Ink drawing of a long-legged robot picking a pear into its own basket">
+      <figcaption><h3 class="pen">Forager</h3><p>Picks fruit and carries it out of the rows.</p></figcaption>
+    </figure>
+  </div>
+  <p class="caption">Concept drawings. No hardware shown here exists yet.</p>
+</section>
+
+<!-- ===== TWO CONSTRAINTS ===== -->
+<section class="wrap follow-on">
+  <h2 class="headline">Two constraints</h2>
+  <div class="constraints">
+    <div class="constraint">
+      <img src="./assets/detail-learner.webp" width="480" height="480" loading="lazy" alt="The learner set into the forager’s scale armor">
+      <div>
+        <h3 class="title">Everything runs onboard</h3>
+        <p>The agent is self-contained: no cloud, no tether, no remote pilot.</p>
+      </div>
+    </div>
+    <div class="constraint">
+      <img src="./assets/detail-hand.webp" width="480" height="480" loading="lazy" alt="A soft hand cupping a pear on the branch">
+      <div>
+        <h3 class="title">It learns continually from its own experience</h3>
+        <p>All of its training data is embodiment-native: gathered by the body being deployed, in the place it works.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== QUESTIONS ===== -->
+<section class="lake" id="questions">
+  <div class="wrap">
+    <h2 class="headline">The questions we’re working on</h2>
+    <ol class="questions">
+      <li>How far can an agent get learning a physical task purely from its own experience?</li>
+      <li>How do we keep learning going over long horizons without forgetting what came before?</li>
+      <li>When an agent chooses its own experience, does it generate the data it needs?</li>
+      <li>How much compute and energy can active, selective sensing save?</li>
+      <li>How do we build representations that degrade gracefully when a sensor fails?</li>
+      <li>Can separate senses teach each other, with no labels at all?</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ===== GET INVOLVED ===== -->
+<section class="wrap" id="involved">
+  <div class="split">
+    <h2 class="headline">Get involved</h2>
+    <div>
+      <p class="lead">Follow the research: regular notes on what we’re building, testing and learning.</p>
+      <!-- MAILING LIST, form 2 of 2 -->
+      <form class="signup" action="https://buttondown.com/api/emails/embed-subscribe/YOUR-USERNAME" method="post">
+        <label for="email-2">Email address</label>
+        <div class="row">
+          <input id="email-2" name="email" type="email" autocomplete="email" placeholder="you@university.edu" required aria-describedby="help-2 message-2">
+          <input type="hidden" name="embed" value="1">
+          <button class="button quiet" type="submit">Join the list</button>
+        </div>
+        <p class="message" id="message-2" role="status" hidden></p>
+        <p class="caption" id="help-2">Regular research notes. Unsubscribe any time.</p>
+      </form>
+    </div>
+  </div>
+  <div class="ways">
+    <div class="way">
+      <h3 class="title">Share your perspective</h3>
+      <p>If you work on continual learning, online reinforcement learning, equivariant representations or active perception, we’d love to hear how you’d approach these problems.</p>
+      <a class="button quiet" href="mailto:hello@animistrobotics.com?subject=Share%20your%20perspective">Write to us</a>
+    </div>
+    <div class="way">
+      <h3 class="title">Advise</h3>
+      <p>We’re forming a small circle of research advisors who meet with us once a month and help shape our direction.</p>
+      <a class="button quiet" href="mailto:hello@animistrobotics.com?subject=Advise">Talk about advising</a>
+    </div>
+    <div class="way">
+      <h3 class="title">Join the founding team</h3>
+      <p>We’re looking for founding members who want to work on fundamental problems with real robots.</p>
+      <a class="button quiet" href="mailto:hello@animistrobotics.com?subject=Join%20the%20founding%20team">Start a conversation</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="wrap split follow-on">
+  <h2 class="headline">About</h2>
+  <div class="prose">
+    <p>Animist Robotics was started by computer scientists who have spent their careers making machine learning work outside the lab: in consumer motion tracking, forward-deployed ML, simulation and data tools for autonomous vehicles.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#"><img class="on-light" src="./assets/logo-spruce.svg" alt="Animist Robotics, back to top" width="293" height="30"><img class="on-dark" src="./assets/logo-fog.svg" alt="Animist Robotics, back to top" width="293" height="30"></a>
+      <p class="caption">© 2026 Agarwal AI, Inc. Drawings show concepts, not products.</p>
+    </div>
+    <a class="email" href="mailto:hello@animistrobotics.com">hello@animistrobotics.com</a>
+  </div>
+</footer>
+
+<script src="./theme.js"></script>
+<script src="./signup.js"></script>
+</body>
+</html>
