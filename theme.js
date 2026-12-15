@@ -1,5 +1,5 @@
-// Light and dark. The page follows the visitor's system until they press the button.
-// Their choice is remembered, unless it matches the system; then the page follows the system again.
+// Light and dark. The page follows the visitor's system setting, including macOS switching at sunset.
+// The button overrides it, and that choice is remembered until the system next changes.
 (function () {
   var root = document.documentElement;
   var button = document.querySelector('.theme');
@@ -21,12 +21,16 @@
     if (sameAsSystem) root.removeAttribute('data-theme');
     else root.setAttribute('data-theme', next);
     try {
-      if (sameAsSystem) localStorage.removeItem('theme');
-      else localStorage.setItem('theme', next);
+      if (sameAsSystem) localStorage.removeItem('theme-choice');
+      else localStorage.setItem('theme-choice', next);
     } catch (e) {}
     show();
   });
-  if (system.addEventListener) system.addEventListener('change', show);
+  if (system.addEventListener) system.addEventListener('change', function () {
+    root.removeAttribute('data-theme');
+    try { localStorage.removeItem('theme-choice'); } catch (e) {}
+    show();
+  });
 
   button.hidden = false;
   show();

@@ -17,8 +17,16 @@
 <meta property="og:image:alt" content="The Animist Robotics logo beside an ink drawing of a walking robot picking a pear, in a foggy forest">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="color-scheme" content="light dark">
-<!-- Applies a saved light or dark choice before the page draws. With none saved, the page follows the system. -->
-<script>try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}</script>
+<!-- The page follows the system's light or dark setting. A choice made with the button applies only until the system next changes. -->
+<script>
+try {
+  var choice = localStorage.getItem('theme-choice');
+  var system = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  if (choice === system) localStorage.removeItem('theme-choice');
+  else if (choice === 'light' || choice === 'dark') document.documentElement.setAttribute('data-theme', choice);
+  localStorage.removeItem('theme'); // left by an earlier version
+} catch (e) {}
+</script>
 <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="./assets/touch-icon.png">
 
